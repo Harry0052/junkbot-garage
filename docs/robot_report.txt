@@ -1,0 +1,69 @@
+Junkbot Garage robot report. Each line: a head, a body and a base, and what happens in one 15-second test (BOOST pressed where the course suggests).
+
+COURSE ramp (Ramp Run): finish at 16.0, gold within 4.3 s, silver within 5.4 s.
+  starters: 12 finish, {"finish":12,"slid":6}; best bucket + barrel + pogo in 4.6 s (silver)
+    bucket + barrel + wheels     slid       4.4 s        2 bolts  It slid back down the ramp: not enough grip. Treads or legs grip bette
+    bucket + barrel + treads     finish     4.8 s silver 3 bolts  Over the line!
+    bucket + barrel + pogo       finish     4.6 s silver 3 bolts  Over the line!
+    bucket + fridge + wheels     slid       4.4 s        2 bolts  It slid back down the ramp: not enough grip. Treads or legs grip bette
+    bucket + fridge + treads     finish     4.8 s silver 3 bolts  Over the line!
+    bucket + fridge + pogo       finish     4.6 s silver 3 bolts  Over the line!
+    lamp + barrel + wheels       slid       4.4 s        2 bolts  It slid back down the ramp: not enough grip. Treads or legs grip bette
+    lamp + barrel + treads       finish     4.8 s silver 3 bolts  Over the line!
+    lamp + barrel + pogo         finish     4.6 s silver 3 bolts  Over the line!
+    lamp + fridge + wheels       slid       4.4 s        2 bolts  It slid back down the ramp: not enough grip. Treads or legs grip bette
+    lamp + fridge + treads       finish     4.8 s silver 3 bolts  Over the line!
+    lamp + fridge + pogo         finish     4.6 s silver 3 bolts  Over the line!
+    toaster + barrel + wheels    slid       4.4 s        2 bolts  It slid back down the ramp: not enough grip. Treads or legs grip bette
+    toaster + barrel + treads    finish     4.8 s silver 3 bolts  Over the line!
+    toaster + barrel + pogo      finish     4.6 s silver 3 bolts  Over the line!
+    toaster + fridge + wheels    slid       4.4 s        2 bolts  It slid back down the ramp: not enough grip. Treads or legs grip bette
+    toaster + fridge + treads    finish     4.8 s silver 3 bolts  Over the line!
+    toaster + fridge + pogo      finish     4.6 s silver 3 bolts  Over the line!
+  every part: 120 finish, {"finish":120,"slid":20}; best bucket + barrel + monster in 3.3 s (gold)
+
+COURSE gap (Gap Jump): finish at 15.5, gold within 3.6 s, silver within 4.6 s.
+  starters: 12 finish, {"fell":6,"finish":12}; best bucket + barrel + wheels in 3.1 s (gold)
+    bucket + barrel + wheels     finish     3.1 s gold   3 bolts  Over the line!
+    bucket + barrel + treads     fell       3.1 s        2 bolts  It fell into the gap. It needs more speed off the kicker, a hop, or je
+    bucket + barrel + pogo       finish     3.9 s silver 3 bolts  Over the line!
+    bucket + fridge + wheels     finish     3.1 s gold   3 bolts  Over the line!
+    bucket + fridge + treads     fell       3.1 s        2 bolts  It fell into the gap. It needs more speed off the kicker, a hop, or je
+    bucket + fridge + pogo       finish     3.9 s silver 2 bolts  Over the line!
+    lamp + barrel + wheels       finish     3.1 s gold   3 bolts  Over the line!
+    lamp + barrel + treads       fell       3.1 s        2 bolts  It fell into the gap. It needs more speed off the kicker, a hop, or je
+    lamp + barrel + pogo         finish     3.9 s silver 3 bolts  Over the line!
+    lamp + fridge + wheels       finish     3.1 s gold   3 bolts  Over the line!
+    lamp + fridge + treads       fell       3.1 s        2 bolts  It fell into the gap. It needs more speed off the kicker, a hop, or je
+    lamp + fridge + pogo         finish     3.9 s silver 3 bolts  Over the line!
+    toaster + barrel + wheels    finish     3.1 s gold   3 bolts  Over the line!
+    toaster + barrel + treads    fell       3.1 s        2 bolts  It fell into the gap. It needs more speed off the kicker, a hop, or je
+    toaster + barrel + pogo      finish     3.9 s silver 3 bolts  Over the line!
+    toaster + fridge + wheels    finish     3.1 s gold   3 bolts  Over the line!
+    toaster + fridge + treads    fell       3.1 s        2 bolts  It fell into the gap. It needs more speed off the kicker, a hop, or je
+    toaster + fridge + pogo      finish     3.9 s silver 2 bolts  Over the line!
+  every part: 89 finish, {"fell":50,"finish":89,"tipped":1}; best bucket + rocket + monster in 2.3 s (gold)
+
+COURSE push (Crate Push): finish at 12.0, gold within 5.0 s, silver within 7.0 s.
+  starters: 3 finish, {"finish":3,"stuck":15}; best toaster + fridge + treads in 6.4 s (silver)
+    bucket + barrel + wheels     stuck      3.3 s        0 bolts  The crate did not budge: this robot pushes 176, the crate needs more t
+    bucket + barrel + treads     stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 372, the crate needs more t
+    bucket + barrel + pogo       stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 274, the crate needs more t
+    bucket + fridge + wheels     stuck      3.3 s        0 bolts  The crate did not budge: this robot pushes 374, the crate needs more t
+    bucket + fridge + treads     finish     6.5 s silver 0 bolts  The crate is in the zone!
+    bucket + fridge + pogo       stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 583, the crate needs more t
+    lamp + barrel + wheels       stuck      3.3 s        0 bolts  The crate did not budge: this robot pushes 171, the crate needs more t
+    lamp + barrel + treads       stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 363, the crate needs more t
+    lamp + barrel + pogo         stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 267, the crate needs more t
+    lamp + fridge + wheels       stuck      3.3 s        0 bolts  The crate did not budge: this robot pushes 370, the crate needs more t
+    lamp + fridge + treads       finish     6.6 s silver 3 bolts  The crate is in the zone!
+    lamp + fridge + pogo         stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 576, the crate needs more t
+    toaster + barrel + wheels    stuck      3.3 s        0 bolts  The crate did not budge: this robot pushes 180, the crate needs more t
+    toaster + barrel + treads    stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 381, the crate needs more t
+    toaster + barrel + pogo      stuck      3.2 s        0 bolts  The crate did not budge: this robot pushes 281, the crate needs more t
+    toaster + fridge + wheels    stuck      3.3 s        0 bolts  The crate did not budge: this robot pushes 379, the crate needs more t
+    toaster + fridge + treads    finish     6.4 s silver 0 bolts  The crate is in the zone!
+    toaster + fridge + pogo      stuck      3.2 s        0 bolts  Too slow to get the crate there in time. A faster or stronger base hel
+  every part: 34 finish, {"finish":34,"stuck":105,"timeout":1}; best toaster + fridge + monster in 4.2 s (gold)
+
+RESULT: every course can be finished with the starter parts

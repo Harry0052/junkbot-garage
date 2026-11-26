@@ -1,0 +1,48 @@
+{
+ "_comment": "All balance numbers. Metres, seconds, kilograms.",
+ "gravity": 9.8,
+ "time_limit": 15.0,
+ "battery_per_second": 1.0,
+ "boost_battery": 1.5,
+ "burst": {
+  "seconds": 1.0,
+  "speed": 1.6,
+  "force": 1.6
+ },
+ "hop": {
+  "up": 4.6,
+  "forward": 1.2
+ },
+ "jet": {
+  "seconds": 1.1,
+  "lift": 13.5,
+  "forward": 2.5
+ },
+ "wobble": {
+  "spring": 60.0,
+  "damping": 7.0,
+  "landing_kick": 1.0,
+  "accel_kick": 0.025
+ },
+ "tip": {
+  "base_deg": 26.0,
+  "per_balance_deg": 16.0,
+  "per_metre_deg": 8.0,
+  "min_deg": 14.0,
+  "max_deg": 75.0
+ },
+ "rewards": {
+  "finish": 8,
+  "first_finish": 15,
+  "medal": {
+   "bronze": 5,
+   "silver": 10,
+   "gold": 20
+  },
+  "token": 2
+ },
+ "course_unlock": {
+  "gap": "ramp",
+  "push": "gap"
+ }
+}

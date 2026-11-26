@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Adaptive icon foreground: the robot, inside the safe zone. Original artwork. -->
+  <g transform="translate(512 512) scale(0.66) translate(-512 -540)">
+  <g stroke="#2E3338" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <!-- pram wheels -->
+    <rect x="330" y="760" width="360" height="40" rx="12" fill="#4E565D"/>
+    <circle cx="380" cy="840" r="70" fill="#8C959C"/><circle cx="380" cy="840" r="26" fill="#F4B94F"/>
+    <circle cx="640" cy="840" r="70" fill="#8C959C"/><circle cx="640" cy="840" r="26" fill="#F4B94F"/>
+    <!-- tin barrel body -->
+    <rect x="350" y="450" width="320" height="320" rx="60" fill="#8C959C"/>
+    <line x1="350" y1="540" x2="670" y2="540"/><line x1="350" y1="680" x2="670" y2="680"/>
+    <rect x="440" y="585" width="140" height="56" rx="10" fill="#F4B94F" stroke-width="10"/>
+    <!-- bucket head -->
+    <path d="M 400 450 L 620 450 L 650 250 L 370 250 Z" fill="#B9BFC4"/>
+    <path d="M 360 250 Q 510 120 660 250" fill="none"/>
+    <!-- googly eyes -->
+    <circle cx="455" cy="350" r="52" fill="#FFFFFF"/><circle cx="470" cy="368" r="24" fill="#2E3338"/>
+    <circle cx="570" cy="350" r="52" fill="#FFFFFF"/><circle cx="552" cy="336" r="24" fill="#2E3338"/>
+  </g>
+  </g>
+</svg>

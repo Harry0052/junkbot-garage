@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Adaptive icon background. Original artwork. -->
+  <rect width="1024" height="1024" fill="#E9E7DC"/>
+  <g fill="#D6D3C4"><circle cx="80" cy="80" r="10"/><circle cx="180" cy="80" r="10"/><circle cx="280" cy="80" r="10"/><circle cx="80" cy="180" r="10"/><circle cx="944" cy="80" r="10"/><circle cx="844" cy="80" r="10"/><circle cx="944" cy="180" r="10"/><circle cx="80" cy="944" r="10"/><circle cx="944" cy="944" r="10"/></g>
+  <circle cx="512" cy="540" r="400" fill="#ED7158"/>
+  <rect x="0" y="900" width="1024" height="124" fill="#C9A77C"/>
+</svg>

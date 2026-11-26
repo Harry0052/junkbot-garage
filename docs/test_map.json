@@ -1,0 +1,54 @@
+{
+	"title": "Junkbot Garage",
+	"sweeps": [
+		{"label": "Ramp Run with the starter parts", "file": "docs/robot_report.txt", "prefixes": ["COURSE ramp"], "ok_pattern": "Ramp Run"},
+		{"label": "Every robot on every course (starters and all parts)", "file": "docs/robot_report.txt", "prefixes": ["  starters:"], "ok_pattern": "finish"},
+		{"label": "Robot sweep result", "file": "docs/robot_report.txt", "prefixes": ["RESULT:"], "ok_pattern": "every course can be finished with the starter parts"}
+	],
+	"blueprint": [
+		{"id": "T01", "text": "Missing component blocks start with feedback.",
+			"tests": ["test_robot.gd::test_t01_a_missing_part_blocks_the_test_with_feedback", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["TEST does not start", "and says what is missing", "no test was counted"]},
+		{"id": "T02", "text": "Part swap affects visible capabilities.",
+			"tests": ["test_robot.gd::test_t02_a_part_swap_changes_what_the_robot_can_do"],
+			"bot": ["the grip bar drops", "the same course, a different ending", "the reason names grip", "barrel on wheels cannot move 120 kg", "the fridge on treads pushes it home"]},
+		{"id": "T03", "text": "Physics safely resets all rigidbodies.",
+			"how": "The course physics is the game's own deterministic model, not engine rigid bodies: a reset puts every value back exactly, and a reset run ends exactly like a new one.",
+			"tests": ["test_robot.gd::test_t03_a_reset_puts_everything_back_exactly", "test_robot.gd::test_every_robot_on_every_course_ends_sanely"],
+			"bot": ["back on the course in"]},
+		{"id": "T04", "text": "Medals not granted after timeout.",
+			"tests": ["test_robot.gd::test_t04_no_medal_after_a_timeout", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["no scrap lost, no medal granted (T04)"]},
+		{"id": "T05", "text": "Save restores exact robot.",
+			"tests": ["test_robot.gd::test_t05_the_save_restores_the_exact_robot", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["the robot on the bench is in the save file exactly", "with the scrap and the parts bought"]},
+		{"id": "T06", "text": "A failure remains funny not frustrating.",
+			"how": "Automated part: every failure gets a blueprint stamp, a reason, the stat involved, costs nothing, goes on the wall, and RETRY is back on the course in under two seconds. Whether it is funny needs watching players (MANUAL_TEST.md).",
+			"bot": ["a blueprint stamp, and no penalty (T06)", "the stamp goes on the garage wall", "back on the course in"]}
+	],
+	"matrix": [
+		{"case": "Cold start", "tests": ["test_flow.gd::test_full_screen_flow_and_state_machine"], "bot": ["a new player is offered PLAY"]},
+		{"case": "First tutorial", "bot": ["a first visit is guided", "the Tank Treads are on the robot", "the tutorial is over and saved"]},
+		{"case": "Interruption / phone call", "how": "Simulated: the OS 'application paused' notification is sent. A real call needs a device.", "bot": ["the robot on the bench is in the save file exactly"]},
+		{"case": "App background then resume", "bot": ["the course clock stops while paused", "and runs again", "the robot on the bench is in the save file exactly"], "tests": ["test_kit.gd::test_flush_saves_every_change_even_without_commit", "test_flow.gd::test_full_screen_flow_and_state_machine"]},
+		{"case": "Rapid double tapping", "how": "A run is paid through its run id, so finishing or showing it twice pays once; BOOST can only fire while a charge is left; random presses are part of the soak.", "tests": ["test_robot.gd::test_t04_no_medal_after_a_timeout", "test_flow.gd::test_full_screen_flow_and_state_machine"], "soak": true},
+		{"case": "Swipe off-screen", "how": "A part dragged off the stage is not fitted; the soak drags touches past the screen edges.", "soak": true},
+		{"case": "Orientation / aspect mismatch", "how": "Portrait is locked; layouts are checked from 9:16 phones to a 3:4 tablet.", "sizes": 4},
+		{"case": "30 fps vs 60 fps", "tests": ["test_robot.gd::test_the_same_run_at_30_and_60_fps_and_after_a_pause"]},
+		{"case": "Mute and reduced motion", "tests": ["test_kit.gd::test_music_and_sound_volumes_are_independent_and_can_mute", "test_kit.gd::test_reduce_motion_switch_disables_slow_motion"], "bot": ["reduce-motion toggle switches on", "dragging the SFX slider lowers the volume"]},
+		{"case": "No connectivity", "how": "No script uses a network API and the Android export requests no network permission.", "tests": ["test_kit.gd::test_game_needs_no_network"]},
+		{"case": "Invalid save file", "tests": ["test_save_store.gd::test_corrupt_main_file_recovers_from_backup", "test_save_store.gd::test_unreadable_save_resets_to_defaults_without_crashing", "test_save_store.gd::test_invalid_fields_are_repaired_field_by_field", "test_robot.gd::test_bad_save_data_is_repaired"]},
+		{"case": "Full replay / reset", "tests": ["test_kit.gd::test_reset_progress_clears_progress_but_keeps_settings", "test_flow.gd::test_full_screen_flow_and_state_machine"]},
+		{"case": "Completion twice in one frame", "how": "A run banked twice pays once.", "tests": ["test_robot.gd::test_t04_no_medal_after_a_timeout"]},
+		{"case": "Launch on small screen", "bot_label": "360x640"},
+		{"case": "Larger text", "large_text": true, "tests": ["test_kit.gd::test_larger_text_scales_fonts"]},
+		{"case": "Every robot ends sanely", "how": "Extra to the blueprint's list: all 420 robot-and-course tests end within 15 s with a stated reason and finite numbers.", "tests": ["test_robot.gd::test_every_robot_on_every_course_ends_sanely"]}
+	],
+	"not_tested": [
+		"Play on a physical phone or tablet, and watching people fail (T06).",
+		"Sound by ear. Levels and lengths were checked numerically only.",
+		"iOS export (needs macOS and Xcode) and release-signed Android builds.",
+		"The web build was exported but not opened in a browser for this report.",
+		"Device rotation, incoming calls and low-memory kills on real hardware (the app-pause path was simulated)."
+	]
+}
