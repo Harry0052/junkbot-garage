@@ -1,0 +1,54 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+=== Junkbot Garage tests (Godot 4.7.2-stable (official)) ===
+PASS  test_compile.gd::test_every_script_compiles  (52 checks, 454 ms)
+PASS  test_flow.gd::test_full_screen_flow_and_state_machine  (29 checks, 403 ms)
+PASS  test_kit.gd::test_music_and_sound_volumes_are_independent_and_can_mute  (10 checks, 1 ms)
+PASS  test_kit.gd::test_reduce_motion_switch_disables_slow_motion  (4 checks, 0 ms)
+PASS  test_kit.gd::test_vibration_switch  (2 checks, 1 ms)
+PASS  test_kit.gd::test_larger_text_scales_fonts  (2 checks, 0 ms)
+PASS  test_kit.gd::test_reset_progress_clears_progress_but_keeps_settings  (20 checks, 1 ms)
+PASS  test_kit.gd::test_flush_saves_every_change_even_without_commit  (7 checks, 3 ms)
+PASS  test_kit.gd::test_game_needs_no_network  (425 checks, 10 ms)
+PASS  test_robot.gd::test_the_content_matches_the_blueprint  (6 checks, 0 ms)
+PASS  test_robot.gd::test_t01_a_missing_part_blocks_the_test_with_feedback  (7 checks, 0 ms)
+PASS  test_robot.gd::test_t02_a_part_swap_changes_what_the_robot_can_do  (11 checks, 14 ms)
+PASS  test_robot.gd::test_t03_a_reset_puts_everything_back_exactly  (6 checks, 11 ms)
+PASS  test_robot.gd::test_every_robot_on_every_course_ends_sanely  (1 checks, 863 ms)
+PASS  test_robot.gd::test_the_same_run_at_30_and_60_fps_and_after_a_pause  (1 checks, 4 ms)
+PASS  test_robot.gd::test_t04_no_medal_after_a_timeout  (11 checks, 2 ms)
+PASS  test_robot.gd::test_t05_the_save_restores_the_exact_robot  (4 checks, 0 ms)
+PASS  test_robot.gd::test_a_new_garage  (5 checks, 0 ms)
+PASS  test_robot.gd::test_parts_are_bought_once_with_scrap  (8 checks, 1 ms)
+PASS  test_robot.gd::test_bad_save_data_is_repaired  (6 checks, 0 ms)
+PASS  test_save_store.gd::test_first_launch_uses_defaults_without_a_file  (4 checks, 0 ms)
+PASS  test_save_store.gd::test_round_trip_preserves_types_and_values  (11 checks, 1 ms)
+PASS  test_save_store.gd::test_write_is_atomic_and_keeps_a_backup  (7 checks, 1 ms)
+PASS  test_save_store.gd::test_corrupt_main_file_recovers_from_backup  (2 checks, 1 ms)
+PASS  test_save_store.gd::test_unreadable_save_resets_to_defaults_without_crashing  (18 checks, 3 ms)
+PASS  test_save_store.gd::test_invalid_fields_are_repaired_field_by_field  (10 checks, 0 ms)
+PASS  test_save_store.gd::test_partially_valid_save_keeps_the_good_fields  (4 checks, 0 ms)
+WARNING: Exponent too high
+     at: built_in_strtod (core/string/ustring.cpp:2553)
+     GDScript backtrace (most recent call first):
+         [0] _read_dict (res://kit/save_store.gd:129)
+         [1] load_data (res://kit/save_store.gd:40)
+         [2] test_non_finite_numbers_are_rejected (res://tests/test_save_store.gd:130)
+         [3] run (res://kit/testing/runner.gd:52)
+WARNING: Exponent too high
+     at: built_in_strtod (core/string/ustring.cpp:2553)
+     GDScript backtrace (most recent call first):
+         [0] _read_dict (res://kit/save_store.gd:129)
+         [1] load_data (res://kit/save_store.gd:40)
+         [2] test_non_finite_numbers_are_rejected (res://tests/test_save_store.gd:130)
+         [3] run (res://kit/testing/runner.gd:52)
+PASS  test_save_store.gd::test_non_finite_numbers_are_rejected  (2 checks, 1 ms)
+PASS  test_save_store.gd::test_migration_hook_runs_for_older_versions  (5 checks, 3 ms)
+PASS  test_save_store.gd::test_sanitize_hook_applies_domain_rules  (2 checks, 1 ms)
+PASS  test_save_store.gd::test_reset_can_keep_selected_keys  (2 checks, 0 ms)
+PASS  test_save_store.gd::test_repeated_saves_and_loads_are_stable  (13 checks, 78 ms)
+
+RESULT: 32 passed, 0 failed, 697 checks, 1.86 s
+STATUS: PASS
+
